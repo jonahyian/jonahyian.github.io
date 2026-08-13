@@ -14,6 +14,13 @@ import { CATEGORIES, UI_TEXT } from '@/data/siteData';
 const allPostsMap = parseAllPosts();
 
 function getInitialStateFromHash() {
+  // Handle SPA 404 redirect string (?/blog/slug -> #/blog/slug)
+  const search = window.location.search;
+  if (search && search.startsWith('?/')) {
+    const cleanPath = search.slice(2).replace(/&.*$/, '');
+    window.history.replaceState(null, '', window.location.pathname + '#/' + cleanPath);
+  }
+
   const hash = window.location.hash.replace(/^#\/?/, '');
   if (!hash) return { activeTab: 'home', selectedSlug: null };
 
