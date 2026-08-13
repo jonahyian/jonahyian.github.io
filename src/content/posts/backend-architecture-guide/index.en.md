@@ -10,8 +10,6 @@ As backend engineers, we often dread two major issues:
 1. Code turning into messy spaghetti as the project scales.
 2. Dependency hell where environment breaks unexpectedly across dev and production.
 
-While designing a production-grade async backend service for GenAI and high-concurrency workloads, I refined a clean Python architecture pattern (`Async Core Engine`). Here are my key takeaways and personal learnings.
-
 ---
 
 ### 💡 Why Structure It This Way?
