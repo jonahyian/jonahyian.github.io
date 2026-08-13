@@ -14,11 +14,11 @@ function generateSitemap() {
 
   const tabs = ['blog', 'projects', 'resume', 'contact'];
   tabs.forEach(tab => {
-    urls += `  <url>\n    <loc>https://jonahyian.github.io/#/${tab}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.8</priority>\n  </url>\n`;
+    urls += `  <url>\n    <loc>https://jonahyian.github.io/${tab}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.8</priority>\n  </url>\n`;
   });
 
   slugs.forEach(slug => {
-    urls += `  <url>\n    <loc>https://jonahyian.github.io/#/blog/${slug}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.9</priority>\n  </url>\n`;
+    urls += `  <url>\n    <loc>https://jonahyian.github.io/blog/${slug}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.9</priority>\n  </url>\n`;
   });
 
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}</urlset>\n`;
